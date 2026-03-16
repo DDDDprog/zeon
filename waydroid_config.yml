@@ -1,0 +1,42 @@
+# Waydroid Configuration
+# Android container for running Android apps on Linux
+
+[Waydroid]
+arch = x86_64
+distribution = "Android"
+vendor = "Generic"
+system_type = "generic"
+javascript_engine = "Node.js"
+
+# Display settings
+[Waydroid/Display]
+safe_width = 720
+safe_height = 1280
+width = 1080
+height = 1920
+density = 420
+orientation = 0
+
+# Network settings
+[Waydroid/Network]
+nat = "true"
+
+# Hardware acceleration
+[Waydroid/Hardware]
+gles_driver = "1"
+
+# Session settings  
+[Waydroid/Session]
+clipboard = "true"
+sensors = "true"
+camera = "false"
+
+# Android-specific settings
+[android]
+ro.adb.secure = "0"
+ro.secure = "0"
+security.perf_harden = "0"
+
+# Performance settings
+[performance]
+cpu_boost = "true"
