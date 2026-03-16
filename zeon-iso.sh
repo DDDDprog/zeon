@@ -109,7 +109,8 @@ EOF
 
 # Create ISO
 echo -e "${YELLOW}[5/5] Creating ISO...${NC}"
-OUTPUT_ISO="/workspace/project/android-like-os/zeon-live.iso"
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+OUTPUT_ISO="${SCRIPT_DIR}/zeon-live.iso"
 
 xorriso -as mkisofs \
     -iso-level 3 \
